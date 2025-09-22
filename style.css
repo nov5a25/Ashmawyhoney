@@ -1,0 +1,262 @@
+*{
+    padding: 0;
+    margin:0;
+}
+html,body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    font-size: 20px;
+    
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000; /* خلي الهيدر فوق المحتوى */
+    color: #fff;
+    backdrop-filter: blur(4px); /* اختياري: يعطي تأثير طفيف */
+}
+
+/* ادفع .intro-img لتحت الهيدر */
+.intro-section{
+    margin-top: 70px;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #fcfcfc;
+    text-decoration: none;
+    font-family: cairo, sans-serif;
+}
+.box-btn{
+    display: flex;
+    gap: 15px;
+}
+.head_btn{
+    font-family: cairo, sans-serif;
+    text-decoration: none;
+    color: #ffffff;
+    padding: 8px 15px;
+    position: relative;
+    width: max-content;
+   
+   
+}
+
+.head_btn::after{
+    content: ' ';
+    background-color: #bd6712;
+    position: absolute;
+    height: 2px;
+    width: 0;
+    bottom: 0;
+    right: 0;
+    transition: width 0.25s ease;
+    
+}
+.box-btn .head_btn:hover::after{
+    width: 100%;
+}
+
+
+.intro-section{
+    width: 100%;
+     height: 80vh; 
+    /* بدل الخلفية إذا أردت صورة بدل التدرج */
+    /* background: url('img/intro.jpg') no-repeat center center/cover; */
+    background: linear-gradient(to bottom, #8c3505, #be6812);
+    margin-top: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.intro-photo{
+
+   /*background: #bd6712;*/
+   width: 60%;
+   height: auto;
+   
+   
+}
+
+.intro-bee{
+    position: relative;
+    width: 100%;
+    height: auto;
+    /* right: 292px; */
+    top: 60px;
+}
+.intro-text{
+    width: 40%;
+    height: auto;
+    color: #fff;
+    padding: 25px;
+    
+    
+    
+}
+.intro-text h1{
+    font-size: 36px;
+    font-family: cairo, sans-serif;
+    margin-bottom: 20px;
+}
+
+.intro-text p{
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-family: cairo, sans-serif;
+}
+.intro-text-box{
+    /* background-color: #fff; */
+}
+.intro-more{
+    width: 120px;
+    height: 40px;
+    text-align: center;
+    color: #fff;
+    background-color: #d3b804;
+    padding: 5px 6px;
+    border-radius: 5px;
+    font-family: cairo, sans-serif;
+    
+}
+.intro-more a{
+    text-decoration: none;
+    color: #fff;
+}
+.intro-more:hover{
+    background-color: #ac9606;
+    color: #fff;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.price-section{
+    /* padding: 50px; */
+    text-align: center;
+    font-family: cairo, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    border-radius: 10px;
+
+    
+    
+}
+.price-section h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.price-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.price-card{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.price-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.price-card h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #be6812;
+}
+.price-card p{
+    font-size: 16px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.price-card .price{
+    font-size: 24px;
+    font-weight: bold;
+    color: #d3b804;
+    margin-bottom: 15px;
+}
+.price-card .buy-btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #be6812;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.price-card .buy-btn a{
+    text-decoration: none;
+    color: #fff;
+    font-family: cairo, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+.price-card .buy-btn:hover{
+    background-color: #d3b804;
+}
+.shipping-section{
+    padding: 50px;
+    text-align: center;
+    font-family: cairo, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+    
+    
+}
+.shipping-section h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.shipping-policy{
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #b46011;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  z-index: 100; /* عشان يكون فوق العناصر التانية */
+}
+
+
+/* إذا أردت تعديلاً لشاشات صغيرة */
+@media (max-width: 480px){
+    footer{
+        height: auto;
+        padding: 12px 16px;
+    }
+}
+
+/* تأكد من أن محتوى الصفحة لا يختفي خلف الفوتر */
+body { padding-bottom: 70px; }
