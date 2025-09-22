@@ -1,262 +1,166 @@
-*{
-    padding: 0;
-    margin:0;
+:root{
+    --accent: #be6812;
+    --accent-2: #d3b804;
+    --bg: #ffffff;
+    --header-height: 72px;
 }
-html,body{
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     scroll-behavior: smooth;
-    box-sizing: border-box;
-    background-color: #ffffff;
-    font-size: 20px;
-    
+    background-color: var(--bg);
+    font-size: clamp(16px, 1.8vw, 20px);
+    line-height: 1.4;
+    color: #222;
 }
+
 header{
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    height: 70px;
+    height: var(--header-height);
     display: flex;
-    justify-content: space-around;
     align-items: center;
-    padding: 0 20px;
-    z-index: 1000; /* خلي الهيدر فوق المحتوى */
+    justify-content: space-between;
+    padding: 0 16px;
+    z-index: 1000;
+    background: #8e3706;
     color: #fff;
-    backdrop-filter: blur(4px); /* اختياري: يعطي تأثير طفيف */
-}
-
-/* ادفع .intro-img لتحت الهيدر */
-.intro-section{
-    margin-top: 70px;
+    backdrop-filter: blur(4px);
 }
 
 .logo{
-    font-size: 24px;
-    font-weight: bold;
-    color: #fcfcfc;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #fff;
     text-decoration: none;
-    font-family: cairo, sans-serif;
+    font-family: 'Cairo', sans-serif;
 }
 .box-btn{
     display: flex;
-    gap: 15px;
+    gap: 12px;
 }
 .head_btn{
-    font-family: cairo, sans-serif;
+    font-family: 'Cairo', sans-serif;
     text-decoration: none;
     color: #ffffff;
-    padding: 8px 15px;
+    padding: 8px 12px;
     position: relative;
-    width: max-content;
-   
-   
 }
-
 .head_btn::after{
-    content: ' ';
-    background-color: #bd6712;
+    content: '';
+    background-color: var(--accent);
     position: absolute;
     height: 2px;
     width: 0;
     bottom: 0;
     right: 0;
     transition: width 0.25s ease;
-    
 }
-.box-btn .head_btn:hover::after{
-    width: 100%;
-}
+.box-btn .head_btn:hover::after{ width: 100%; }
 
+/* push page content below header */
+body{ padding-top: var(--header-height); }
 
 .intro-section{
     width: 100%;
-     height: 80vh; 
-    /* بدل الخلفية إذا أردت صورة بدل التدرج */
-    /* background: url('img/intro.jpg') no-repeat center center/cover; */
-    background: linear-gradient(to bottom, #8c3505, #be6812);
-    margin-top: 0;
+    min-height: 60vh;
+    background: linear-gradient(to bottom, #8c3505, var(--accent));
     display: flex;
-    justify-content: space-around;
+    gap: 24px;
     align-items: center;
-}
-
-.intro-photo{
-
-   /*background: #bd6712;*/
-   width: 60%;
-   height: auto;
-   
-   
-}
-
-.intro-bee{
-    position: relative;
-    width: 100%;
-    height: auto;
-    /* right: 292px; */
-    top: 60px;
-}
-.intro-text{
-    width: 40%;
-    height: auto;
-    color: #fff;
-    padding: 25px;
-    
-    
-    
-}
-.intro-text h1{
-    font-size: 36px;
-    font-family: cairo, sans-serif;
-    margin-bottom: 20px;
-}
-
-.intro-text p{
-    font-size: 16px;
-    line-height: 1.6;
-    margin-bottom: 30px;
-    font-family: cairo, sans-serif;
-}
-.intro-text-box{
-    /* background-color: #fff; */
-}
-.intro-more{
-    width: 120px;
-    height: 40px;
-    text-align: center;
-    color: #fff;
-    background-color: #d3b804;
-    padding: 5px 6px;
-    border-radius: 5px;
-    font-family: cairo, sans-serif;
-    
-}
-.intro-more a{
-    text-decoration: none;
-    color: #fff;
-}
-.intro-more:hover{
-    background-color: #ac9606;
-    color: #fff;
-    transition: 0.3s;
-    text-decoration: none;
-}
-.price-section{
-    /* padding: 50px; */
-    text-align: center;
-    font-family: cairo, sans-serif;
-    background-color: #f9f9f9;
-    color: #333;
-    margin-bottom: 50px;
-    margin-top: 50px;
-    border-radius: 10px;
-
-    
-    
-}
-.price-section h2{
-    font-size: 28px;
-    margin-bottom: 20px;
-}
-.price-box{
-    display: flex;
     justify-content: center;
-    gap: 20px;
+    padding: 40px 16px;
     flex-wrap: wrap;
 }
-.price-card{
-    background-color: #fff;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    padding: 20px;
-    width: 250px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.price-card:hover{
-    transform: translateY(-10px);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-}
-.price-card h3{
-    font-size: 22px;
-    margin-bottom: 10px;
-    color: #be6812;
-}
-.price-card p{
-    font-size: 16px;
-    margin-bottom: 15px;
-    line-height: 1.5;
-}
-.price-card .price{
-    font-size: 24px;
-    font-weight: bold;
-    color: #d3b804;
-    margin-bottom: 15px;
-}
-.price-card .buy-btn{
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #be6812;
+
+.intro-text{
+    flex: 1 1 320px;
+    max-width: 640px;
     color: #fff;
-    text-decoration: none;
-    border-radius: 5px;
-    transition: background-color 0.3s ease;
+    padding: 12px 8px;
 }
-.price-card .buy-btn a{
-    text-decoration: none;
-    color: #fff;
-    font-family: cairo, sans-serif;
-    font-size: 16px;
-    font-weight: bold;
-}
-.price-card .buy-btn:hover{
-    background-color: #d3b804;
-}
-.shipping-section{
-    padding: 50px;
-    text-align: center;
-    font-family: cairo, sans-serif;
-    background-color: #ffffff;
-    color: #333;
-    margin-bottom: 50px;
-    margin-top: 50px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+.intro-text h1{ font-size: clamp(1.5rem, 3.5vw, 2.4rem); font-family: 'Cairo', sans-serif; margin-bottom: 12px; }
+.intro-text p{ font-size: 1rem; line-height: 1.6; margin-bottom: 16px; }
+.intro-more{ display: inline-block; padding: 10px 14px; background-color: var(--accent-2); color: #fff; border-radius: 6px; }
+.intro-more a{ color: #fff; text-decoration: none; }
 
-    
-    
-}
-.shipping-section h2{
-    font-size: 28px;
-    margin-bottom: 20px;
-}
-.shipping-policy{
-    max-width: 800px;
-    margin: 0 auto;
-    font-size: 16px;
-    line-height: 1.6;
-    color: #555;
-}
-footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  background: #b46011;
-  color: #fff;
-  text-align: center;
-  padding: 20px;
-  z-index: 100; /* عشان يكون فوق العناصر التانية */
-}
+.intro-photo{ flex: 1 1 260px; max-width: 520px; display:flex; align-items:center; justify-content:center; }
+.intro-bee{ width: 100%; max-width: 420px; height: auto; object-fit: contain; display: block; }
+
+.price-section{ padding: 28px 16px; text-align: center; font-family: 'Cairo', sans-serif; background-color: #f9f9f9; color: #333; margin: 28px 12px; border-radius: 10px; }
+.price-section h2{ font-size: 1.4rem; margin-bottom: 18px; }
+.price-box{ display:flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+.price-card{ background:#fff; border-radius: 10px; padding: 18px; width: 100%; max-width: 300px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); transition: transform .25s ease; }
+.price-card:hover{ transform: translateY(-6px); }
+.price-card h3{ color: var(--accent); margin-bottom: 8px; }
+.price-card p{ color:#444; margin-bottom: 10px; }
+.price-card .price-value{ font-size: 1.1rem; color: var(--accent-2); font-weight:700; margin-bottom: 10px; }
+.price-card .buy-btn{ display:inline-block; background:var(--accent); padding: 10px 14px; border-radius:6px; }
+.price-card .buy-btn a{ color:#fff; text-decoration:none; font-weight:700; }
+
+.shipping-section{ padding: 28px 16px; background:#fff; margin: 20px 12px; border-radius:10px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.shipping-section h2{ margin-bottom: 12px; }
+.shipping-policy{ max-width: 900px; margin:0 auto; color:#555; }
 
 
-/* إذا أردت تعديلاً لشاشات صغيرة */
-@media (max-width: 480px){
-    footer{
-        height: auto;
-        padding: 12px 16px;
-    }
+/* Wave SVG styling */
+.wave{ display:block; width:100%; height:80px; }
+
+/* Responsive adjustments */
+@media (max-width: 900px){
+    .intro-section{ padding: 28px 12px; }
+    .intro-bee{ max-width: 360px; }
+}
+@media (max-width: 600px){
+    .box-btn{ gap:8px; }
+    .intro-text{ order: 2; text-align: center; }
+    .intro-photo{ order: 1; }
+    .intro-section{ min-height: 50vh; padding: 20px 10px; }
+    .price-card{ max-width: 100%; }
 }
 
-/* تأكد من أن محتوى الصفحة لا يختفي خلف الفوتر */
-body { padding-bottom: 70px; }
+/* Hamburger button styles */
+.hamburger{
+    display: none;
+    background: transparent;
+    border: 0;
+    width: 44px;
+    height: 36px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+.hamburger span{
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition: transform .25s ease, opacity .2s ease;
+}
+
+/* Small screens: show hamburger and hide nav by default */
+@media (max-width: 800px){
+    .hamburger{ display:flex; }
+    .box-btn{ display: none; position: absolute; top: var(--header-height); right: 12px; background: rgba(0,0,0,0.85); padding:12px; border-radius:8px; flex-direction: column; min-width: 160px; }
+    .box-btn.open{ display:flex; }
+    .box-btn .head_btn{ padding: 10px 12px; display:block; }
+}
+
+/* Hamburger open animation */
+.hamburger.open span:nth-child(1){ transform: translateY(9px) rotate(45deg); }
+.hamburger.open span:nth-child(2){ opacity: 0; }
+.hamburger.open span:nth-child(3){ transform: translateY(-9px) rotate(-45deg); }
+

@@ -16,11 +16,16 @@
 <body>
   <header>
     <a class="logo">عسل العشماوي</a>
-    <div class="box-btn">
-      <a href="index.html" class="head_btn">الرئيسية</a>
-      <a href="about.html" class="head_btn">الاسعار </a>
-      <a href="about.html" class="head_btn"> سياسة الشحن</a>
-    </div>
+    <button class="hamburger" aria-label="قائمة التنقل" aria-expanded="false" aria-controls="main-navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="main-navigation" class="box-btn" role="navigation">
+      <a href="#" class="head_btn">الرئيسية</a>
+      <a href="#" class="head_btn">الاسعار </a>
+      <a href="#" class="head_btn"> سياسة الشحن</a>
+    </nav>
   </header>
 
 
@@ -36,7 +41,7 @@
       </div>
 
       <div class="intro-more">
-        <a href="about.html" class="intro-btn">المزيد</a>
+        <a href="#" class="intro-btn">المزيد</a>
       </div>
 
     </div>
@@ -47,11 +52,9 @@
     </div>
   </div>
   <!-- الموجة -->
-  <svg class="absolute bottom-0 left-0 w-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340"
-    preserveAspectRatio="none">
-    <!-- موجة مرتفعة -->
-    preserveAspectRatio="none">
-    <path fill="#be6812" fill-opacity="1" d="M0,140
+  <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" preserveAspectRatio="none"
+    aria-hidden="true">
+    <path fill="#be6812" d="M0,140
                  C90,120 90,120 180,140
                  C270,160 270,160 360,140
                  C450,120 450,120 540,140
@@ -60,51 +63,52 @@
                  C990,160 990,160 1080,140
                  C1170,120 1170,120 1260,140
                  C1350,160 1350,160 1440,140
-                 L1440,0 L0,0 Z">
-    </path>
+                 L1440,0 L0,0 Z"></path>
   </svg>
   <section class="price-section">
     <h2> الاسعار</h2>
     <div class="price-box">
       <div class="price-card">
         <h3>عسل سدر</h3>
-        <p class="price-value">200 جنيه</p>
+        <p class="price-value">700 جنيه</p>
         <p class="price-description">عسل سدر طبيعي 100%، مستخرج من أزهار شجرة السدر.</p>
         <div class="buy-btn"><a
             href="https://wa.me/201040467259?text=مرحبا%20،%20عايز%20استفسر%20عن%20العسل%20عسل%20سدر"
-            target="_blank">اشتري الان</a></div>
+            target="_blank">غير متوفر </a></div>
       </div>
       <div class="price-card">
         <h3>عسل سمر</h3>
         <p class="price-value">180 جنيه</p>
         <p class="price-description">عسل سمر طبيعي 100%، مستخرج من أزهار شجرة السمر.</p>
         <div class="buy-btn"><a
-            href="https://wa.me/201040467259?text=مرحبا%20،%20عايز%20استفسر%20عن%20العسل%20عسل%20سمر"
-            target="_blank">اشتري الان</a></div>
+            href="https://wa.me/201040467259?text=مرحبا%20،%20عايز%20استفسر%20عن%20العسل%20عسل%20سمر" target="_blank">
+            غير متوفر</a>
+        </div>
       </div>
       <div class="price-card">
         <h3>عسل زهرة البرسيم</h3>
-        <p class="price-value">150 جنيه</p>
+        <p class="price-value">160 جنيه</p>
         <p class="price-description">عسل زهرة البرسيم طبيعي 100%، مستخرج من أزهار البرسيم.</p>
         <div class="buy-btn"><a
             href="https://wa.me/201040467259?text=مرحبا%20،%20عايز%20استفسر%20عن%20العسل%20عسل%20البرسيم"
             target="_blank">اشتري الان</a></div>
       </div>
-  <section class="shipping-section">
-    <h2> سياسة الشحن</h2>
-      <div class="shipping-policy">
-        <p>نحن نقدم خدمة الشحن السريع لجميع طلبات العسل. يتم تجهيز الطلبات خلال 24-48 ساعة
-        من استلام الطلب، ويتم شحنها عبر شركات توصيل موثوقة لضمان وصول المنتج بحالة ممتازة.
-        تكلفة الشحن تعتمد على موقع العميل وحجم الطلب، وسيتم إعلام العميل بتكلفة الشحن قبل
-        إتمام عملية الشراء. نحن نضمن توصيل الطلبات في الوقت المحدد ونوفر رقم تتبع للعميل
-        لمتابعة حالة الشحنة.</p>
-    </div>
-  </section>
-  <footer>
-    <p>جميع الحقوق محفوظة &copy; Mohmmed Elbhansy @2025  </p>
-  </footer>
+      <section class="shipping-section">
+        <h2> سياسة الشحن</h2>
+        <div class="shipping-policy">
+          <p>نحن نقدم خدمة الشحن السريع لجميع طلبات العسل. يتم تجهيز الطلبات خلال 24-48 ساعة
+            من استلام الطلب، ويتم شحنها عبر شركات توصيل موثوقة لضمان وصول المنتج بحالة ممتازة.
+            تكلفة الشحن تعتمد على موقع العميل وحجم الطلب، وسيتم إعلام العميل بتكلفة الشحن قبل
+            إتمام عملية الشراء. نحن نضمن توصيل الطلبات في الوقت المحدد ونوفر رقم تتبع للعميل
+            لمتابعة حالة الشحنة.</p>
+        </div>
+      </section>
+      <footer>
+        <p>جميع الحقوق محفوظة &copy; Mohmmed Elbhansy @2025 </p>
+      </footer>
 
 
+      <script src="script.js"></script>
 </body>
 
 </html>
